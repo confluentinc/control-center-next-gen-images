@@ -147,7 +147,7 @@
         -->
 
         <!-- Base Image Versions -->
-        <ubi9-minimal.image.version>9.9-1796160797</ubi9-minimal.image.version>
+        <ubi9-minimal.image.version>9.9-1796753429</ubi9-minimal.image.version>
         <ubi9-micro.image.version>9.9-1794478307</ubi9-micro.image.version>
 
         <!-- OS Package Versions -->
@@ -157,7 +157,7 @@
         <git-repo.cp-docker-utils.tag>v1.0.21</git-repo.cp-docker-utils.tag>
 
         <!-- Docker Hub Images -->
-        <golang.image.version>1.27.4-trixie</golang.image.version>
+        <golang.image.version>1.27.5-trixie</golang.image.version>
 
     </properties>
 </project>
