@@ -147,7 +147,7 @@
         -->
 
         <!-- Base Image Versions -->
-        <ubi9-minimal.image.version>9.9-1796753429</ubi9-minimal.image.version>
+        <ubi9-minimal.image.version>9.9-1796838022</ubi9-minimal.image.version>
         <ubi9-micro.image.version>9.9-1794478307</ubi9-micro.image.version>
 
         <!-- OS Package Versions -->
